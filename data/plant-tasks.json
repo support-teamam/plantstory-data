@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "version": 1,
+  "tasks": [
+    {
+      "id": "water-fern",
+      "task": "Water",
+      "system": "watering",
+      "dayInterval": 4,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "fern"
+      ],
+      "description": "Ferns like consistently moist soil — check every few days and never let them dry out."
+    },
+    {
+      "id": "water-flowering",
+      "task": "Water",
+      "system": "watering",
+      "dayInterval": 6,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "flowering"
+      ],
+      "description": "Water when the top inch is dry, about every 5-7 days; flowering plants are thirsty in bloom."
+    },
+    {
+      "id": "water-tropical",
+      "task": "Water",
+      "system": "watering",
+      "dayInterval": 7,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical"
+      ],
+      "description": "Keep lightly moist — water about weekly when the top inch of soil dries out."
+    },
+    {
+      "id": "water-succulent",
+      "task": "Water",
+      "system": "watering",
+      "dayInterval": 18,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent"
+      ],
+      "description": "Soak only when the soil is fully dry — about every 2-3 weeks. Overwatering is the top killer of succulents."
+    },
+    {
+      "id": "water-cactus",
+      "task": "Water",
+      "system": "watering",
+      "dayInterval": 24,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "cactus"
+      ],
+      "description": "Water sparingly when bone-dry — roughly every 3-4 weeks in the growing season, far less in winter."
+    },
+    {
+      "id": "mist-humidity",
+      "task": "Mist / Humidity Check",
+      "system": "grooming",
+      "dayInterval": 3,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical",
+        "fern"
+      ],
+      "description": "Mist or check humidity every few days; tropicals and ferns suffer in dry indoor air."
+    },
+    {
+      "id": "rotate",
+      "task": "Rotate for Even Light",
+      "system": "grooming",
+      "dayInterval": 14,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent",
+        "tropical",
+        "fern",
+        "flowering",
+        "cactus"
+      ],
+      "description": "Quarter-turn every couple of weeks so the plant grows evenly toward the light."
+    },
+    {
+      "id": "pest-check",
+      "task": "Pest Inspection",
+      "system": "pest",
+      "dayInterval": 14,
+      "season": null,
+      "estimatedCost": [
+        0,
+        10
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent",
+        "tropical",
+        "fern",
+        "flowering",
+        "cactus"
+      ],
+      "description": "Check leaf undersides and stems for spider mites, mealybugs, and gnats — early catches are easy to treat."
+    },
+    {
+      "id": "dust-leaves",
+      "task": "Dust / Wipe Leaves",
+      "system": "grooming",
+      "monthInterval": 1,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical",
+        "flowering"
+      ],
+      "description": "Wipe dust off broad leaves monthly so they can photosynthesize and breathe."
+    },
+    {
+      "id": "fert-general",
+      "task": "Fertilize",
+      "system": "fertilizing",
+      "monthInterval": 1,
+      "season": null,
+      "estimatedCost": [
+        0,
+        15
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical",
+        "flowering",
+        "fern"
+      ],
+      "description": "Feed monthly during spring-summer growth with diluted balanced fertilizer; pause in winter."
+    },
+    {
+      "id": "fert-succulent",
+      "task": "Fertilize",
+      "system": "fertilizing",
+      "monthInterval": 2,
+      "season": null,
+      "estimatedCost": [
+        0,
+        15
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent",
+        "cactus"
+      ],
+      "description": "Light feeding every couple of months in the growing season; succulents and cacti need very little."
+    },
+    {
+      "id": "prune-general",
+      "task": "Prune & Deadhead",
+      "system": "pruning",
+      "monthInterval": 2,
+      "season": null,
+      "estimatedCost": [
+        0,
+        10
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical",
+        "flowering",
+        "fern"
+      ],
+      "description": "Trim dead or leggy growth; deadhead spent blooms to encourage more."
+    },
+    {
+      "id": "prune-light",
+      "task": "Remove Dead Growth",
+      "system": "pruning",
+      "monthInterval": 6,
+      "season": null,
+      "estimatedCost": [
+        0,
+        0
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent",
+        "cactus"
+      ],
+      "description": "Pull off shriveled lower leaves and spent stems every so often."
+    },
+    {
+      "id": "repot-general",
+      "task": "Repot / Refresh Soil",
+      "system": "repotting",
+      "monthInterval": 18,
+      "season": null,
+      "estimatedCost": [
+        10,
+        30
+      ],
+      "diy": true,
+      "appliesTo": [
+        "tropical",
+        "flowering",
+        "fern"
+      ],
+      "description": "Move up a pot size or refresh the soil every 12-24 months as the roots fill in."
+    },
+    {
+      "id": "repot-slow",
+      "task": "Repot / Refresh Soil",
+      "system": "repotting",
+      "monthInterval": 30,
+      "season": null,
+      "estimatedCost": [
+        10,
+        30
+      ],
+      "diy": true,
+      "appliesTo": [
+        "succulent",
+        "cactus"
+      ],
+      "description": "Slow growers — repot every 2-3 years into a fast-draining mix."
+    }
+  ]
+}
